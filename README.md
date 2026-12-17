@@ -1,9 +1,9 @@
-﻿<h1 align="center">Little Music - Kotlin</h1>
+<h1 align="center">Little Music - Kotlin</h1>
 
 <p align="center">
  <a><img alt="Min SDK" src="https://img.shields.io/badge/Min SDK-24-020290?logo=android&logoColor=white"/></a>
  <a><img alt="Target SDK" src="https://img.shields.io/badge/Target SDK-37-0EB265?logo=android&logoColor=0EB265"/></a>
- <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.4.20-blue?logo=kotlin&logoColor=white"/></a>
+ <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5.0-blue?logo=kotlin&logoColor=white"/></a>
  <a href="https://opensource.org/licenses/MIT"><img alt="License" src="https://img.shields.io/badge/License-MIT-CC9900?logo=MIT&logoColor=white"/></a>
 </p>
 
@@ -75,7 +75,7 @@ Logout | Share App | Privacy Policy
 
 ---
 
-### ✨ Core Functionalities
+### ? Core Functionalities
 *   **Robust Authentication Flow**: Secure identity management via **Firebase Authentication**.
 *   **Seamless Music Streaming**: Play songs, albums, and explore artist discographies.
 *   **Personalized Playlists & Favorites**: Create custom music collections and bookmark favorite tracks.
@@ -85,7 +85,7 @@ Logout | Share App | Privacy Policy
 
 ---
 
-## 🛠️ Built With
+## ??? Built With
 *   **Language:** [Kotlin](https://kotlinlang.org/)
 *   **UI Framework:** Material Design 3, ViewBinding
 *   **Database:** [Room](https://developer.android.com/training/data-storage/room)
@@ -95,52 +95,52 @@ Logout | Share App | Privacy Policy
 
 ---
 
-### 🏗️ Technical Architecture
+### ??? Technical Architecture
 
 #### User App
 ```text
 app/src/main/java/com/flatcode/littlemusic/
-├── db/                 # Room Database Configuration & DAOs
-├── di/                 # Dependency Injection (Hilt modules)
-├── model/              # Data Entities & Models
-├── repository/         # Repository Pattern Implementation
-├── ui/                 # Presentation Layer
-│   ├── album/          # Albums & Track Lists
-│   ├── artist/         # Artists Profiles & Discography
-│   ├── auth/           # Authentication (Login, Register)
-│   ├── category/       # Category Songs & Genres
-│   ├── favorites/      # Liked Songs & Favorites
-│   ├── main/           # Main Music Player & Dashboard Navigation
-│   ├── profile/        # User Profile Settings
-│   ├── settings/       # App Settings & Privacy Policy
-│   ├── showmore/       # Curated Selections & Most Viewed Tracks
-│   └── song/           # Audio Player Screen & Song Details
-└── utils/              # Extensions, Constants & Utility Classes
++-- db/                 # Room Database Configuration & DAOs
++-- di/                 # Dependency Injection (Hilt modules)
++-- model/              # Data Entities & Models
++-- repository/         # Repository Pattern Implementation
++-- ui/                 # Presentation Layer
+�   +-- album/          # Albums & Track Lists
+�   +-- artist/         # Artists Profiles & Discography
+�   +-- auth/           # Authentication (Login, Register)
+�   +-- category/       # Category Songs & Genres
+�   +-- favorites/      # Liked Songs & Favorites
+�   +-- main/           # Main Music Player & Dashboard Navigation
+�   +-- profile/        # User Profile Settings
+�   +-- settings/       # App Settings & Privacy Policy
+�   +-- showmore/       # Curated Selections & Most Viewed Tracks
+�   +-- song/           # Audio Player Screen & Song Details
++-- utils/              # Extensions, Constants & Utility Classes
 ```
 
 #### Admin App
 ```text
 app/src/main/java/com/flatcode/littlemusicadmin/
-├── di/                 # Dependency Injection (Hilt modules)
-├── model/              # Data Entities & Models
-├── repository/         # Repository Pattern Implementation
-├── ui/                 # Admin Presentation Layer
-│   ├── album/          # Album Creation & Editing
-│   ├── artist/         # Artist Profile Management
-│   ├── auth/           # Admin Authentication
-│   ├── category/       # Category & Genre Management
-│   ├── editorschoice/  # Editor's Choice Picks
-│   ├── main/           # Admin Dashboard
-│   ├── others/         # Additional Admin Tools
-│   ├── profile/        # Admin Profile Settings
-│   ├── song/           # Song Uploads, Audio Links & Metadata
-│   └── user/           # User Management
-└── utils/              # Extensions, Constants & Utility Classes
++-- di/                 # Dependency Injection (Hilt modules)
++-- model/              # Data Entities & Models
++-- repository/         # Repository Pattern Implementation
++-- ui/                 # Admin Presentation Layer
+�   +-- album/          # Album Creation & Editing
+�   +-- artist/         # Artist Profile Management
+�   +-- auth/           # Admin Authentication
+�   +-- category/       # Category & Genre Management
+�   +-- editorschoice/  # Editor's Choice Picks
+�   +-- main/           # Admin Dashboard
+�   +-- others/         # Additional Admin Tools
+�   +-- profile/        # Admin Profile Settings
+�   +-- song/           # Song Uploads, Audio Links & Metadata
+�   +-- user/           # User Management
++-- utils/              # Extensions, Constants & Utility Classes
 ```
 
 ---
 
-## 🚀 Getting Started
+## ?? Getting Started
 
 ### Prerequisites
 *   Android Studio Ladybug or newer.
@@ -159,7 +159,7 @@ app/src/main/java/com/flatcode/littlemusicadmin/
 
 ---
 
-### 🛠️ Technology Stack
+### ??? Technology Stack
 *   **Language**: Kotlin (Modern, expressive, and safe development).
 *   **Dependency Injection**: **Dagger Hilt** (Simplified, standard DI for Android).
 *   **Cloud Infrastructure**: **Firebase** (Scalable authentication and real-time NoSQL storage).
@@ -169,7 +169,7 @@ app/src/main/java/com/flatcode/littlemusicadmin/
 
 ---
 
-## 🔗 Links & Resources
+## ?? Links & Resources
 *   **Legacy Versions:**
     *   [Kotlin Old Code Version](https://github.com/selimdawa/LittleMusicKotlinOld/)
     *   [Java Old Code Version](https://github.com/selimdawa/LittleMusic/)
@@ -177,5 +177,5 @@ app/src/main/java/com/flatcode/littlemusicadmin/
 
 ---
 
-## 📜 License
+## ?? License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
